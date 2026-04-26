@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AkeeTek | Software Development Company</title>
+
+    <meta name="description"
+        content="AkeeTek delivers AI automation, ERP & CRM, technology transformation and digital CX solutions for global enterprises.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/stylesheet.css">
+</head>
+
+
+<body>
+
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar" data-testid="navbar">
+        <div class="nav-inner">
+            <a href="#" class="logo" data-testid="nav-logo">
+                <span class="logo-mark">
+                    <!-- <i class="fa-solid fa-cube"></i> -->
+                    <img src="Images/AkeeTek-Logo.png" alt="AkeeTek">
+                </span>
+                <h1 class="logo-text">AkeeTek</h1>
+            </a>
+
+            <ul class="nav-links" id="navLinks" data-testid="nav-links">
+                <li><a href="#" class="active" data-testid="nav-home">Home</a></li>
+
+                <li class="dropdown">
+                    <a href="#services" data-testid="nav-whatwedo">
+                        What we do <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#services">AI Automation</a></li>
+                        <li><a href="#services">ERP &amp; CRM Solutions</a></li>
+                        <li><a href="#services">Technology Transformation</a></li>
+                        <li><a href="#services">Digital &amp; CX Solutions</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="#recognition-box" data-testid="nav-whoweare">
+                        Who we are <i class="fa-solid fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#recognition-box">Leadership Team</a></li>
+                        <li><a href="#recognition-box">Join Team</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#outcomes-blog" data-testid="nav-blog">Blog</a></li>
+                <li><a href="#footer-box" data-testid="nav-contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-icon" id="menuToggle" onclick="toggleMenu()" aria-label="Toggle menu"
+                data-testid="menu-toggle">
+                <span class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============ HERO / CAROUSEL ============ -->
+    <section class="hero" data-testid="hero">
+        <div class="slides">
+
+            <div class="slide active">
+                <div class="hero-left">
+                    <img src="Images/001-Carousel/AI Automation/AI (1).jpeg" alt="AI Automation">
+                </div>
+
+                <div class="hero-right">
+                    <!-- <span class="eyebrow">AI &amp; Automation</span> -->
+                    <h1>AI Automation &amp; Consulting</h1>
+                    <p>Intelligent Automation with Real Business Impact and Efficiency Gains</p>
+
+                    <div class="stats">
+                        <div class="stat-box highlight">
+                            <h2>30-50%</h2>
+                            <p>Higher Efficiency</p>
+                        </div>
+                        <div class="stat-box highlight">
+                            <h2>20-40%</h2>
+                            <p>Cost Reduction</p>
+                        </div>
+                        <div class="stat-box highlight">
+                            <h2>15-25%</h2>
+                            <p>Business Growth</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="hero-left">
+                    <img src="Images/001-Carousel/ERP & CRM/ERP & CRM.jpeg" alt="ERP CRM">
+                </div>
+
+                <div class="hero-right">
+                    <!-- <span class="eyebrow">Enterprise Platforms</span> -->
+                    <h1>ERP &amp; CRM Solutions</h1>
+                    <p>Streamlining Operations Through Connected Customer Experience Management</p>
+
+                    <div class="stats">
+                        <div class="stat-box highlight">
+                            <h2>25–40%</h2>
+                            <p>Increase Visibility</p>
+                        </div>
+                        <div class="stat-box highlight">
+                            <h2>20–35%</h2>
+                            <p>Higher Retention</p>
+                        </div>
+                        <div class="stat-box highlight">
+                            <h2>15–30%</h2>
+                            <p>Revenue Growth</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="hero-left">
+                    <img src="Images/001-Carousel/Technology Transformation/Technology Transformation.jpeg"
+                        alt="Technology">
+                </div>
+
+                <div class="hero-right">
+                    <!-- <span class="eyebrow">Cloud &amp; Modernization</span> -->
+                    <h1>Technology Transformation</h1>
+                    <p>Driving Sustainable Change with Consistent Business Outcomes</p>
+
+                    <div class="stats">
+                        <div class="stat-box highlight">
+                            <h2>30–50%</h2>
+                            <p>Increase Efficiency</p>
+                        </div>
+                        <div class="stat-box highlight">
+                            <h2>20–40%</h2>
+                            <p>Reduce IT Cost</p>
+                        </div>
+                        <div class="stat-box highlight">
+                            <h2>25–45%</h2>
+                            <p>Faster Service</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide">
+                <div class="hero-left">
+                    <img src="Images/001-Carousel/Digital & CX Solutions/Digital Strategy0990.jpeg" alt="Digital CX">
+                </div>
+
+                <div class="hero-right">
+                    <!-- <span class="eyebrow">Digital Experience</span> -->
+                    <h1>CX &amp; Digital Strategy</h1>
+                    <p>Delivering a 360° Customer Experience That Matters More Than Ever Before.</p>
+
+                    <div class="stats">
+                        <div class="stat-box highlight">
+                            <h2>20–40%</h2>
+                            <p>CSAT / NPS</p>
+                        </div>
+                        <div class="stat-box highlight">
+                            <h2>25–45%</h2>
+                            <p>Increased Engagement</p>
+                        </div>
+                        <div class="stat-box highlight">
+                            <h2>15–30%</h2>
+                            <p>Digital Revenue</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-dots" data-testid="hero-dots">
+                <span class="dot active" onclick="goToSlide(0)" data-testid="hero-dot-0"></span>
+                <span class="dot" onclick="goToSlide(1)" data-testid="hero-dot-1"></span>
+                <span class="dot" onclick="goToSlide(2)" data-testid="hero-dot-2"></span>
+                <span class="dot" onclick="goToSlide(3)" data-testid="hero-dot-3"></span>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- ============ WHAT WE DO ============ -->
+    <section class="section services-section" id="services" data-testid="services-section">
+
+        <h2 class="section-title">What we do</h2>
+
+        <div class="grid">
+
+            <!-- CARD 1 -->
+            <div class="card" id="service-card-0" data-testid="service-card-0">
+                <div class="card-content">
+                    <h3>AI Automation &amp; Consulting</h3>
+                    <p class="default-text">
+                        Smart AI solutions that automate workflows and unlock measurable efficiency at enterprise scale.
+                    </p>
+
+                    <div class="card-image">
+                        <img src="Images/002-What we do/AI & Automation.jpeg" alt="AI Automation">
+                    </div>
+                </div>
+
+                <div class="hover-overlay">
+                    <h3>AI Automation &amp; Consulting</h3>
+                    <p class="default-text">
+                        Smart AI solutions that automate workflows and unlock measurable efficiency at enterprise scale.
+                    </p>
+
+                    <p class="overlay-extra">
+                        We design enterprise automation systems using AI, machine learning and intelligent analytics —
+                        built to compound value as your business grows.
+                    </p>
+
+                    <button class="expand-btn" onclick="openExpand(0)">
+                        Expand <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="card" id="service-card-1" data-testid="service-card-1">
+                <div class="card-content">
+                    <h3>ERP &amp; CRM Solutions</h3>
+                    <p class="default-text">
+                        Unify Business, Integrate Systems, Deliver Customer 360, Drive Growth
+                    </p>
+
+                    <div class="card-image">
+                        <img src="Images/002-What we do/ERP & CRM.jpeg" alt="ERP CRM">
+                    </div>
+                </div>
+
+                <div class="hover-overlay">
+                    <h3>ERP &amp; CRM Solutions</h3>
+                    <p class="default-text">
+                        Unify Business, Integrate Systems, Deliver Customer 360, Drive Growth
+                    </p>
+
+                    <p class="overlay-extra">
+                        ERP and CRM solutions are a lifeline for most businesses, and there is no one-size-fits-all
+                        approach. At AkeeTek, we help customers select, implement, and support the right ERP and CRM
+                        solutions to streamline operations and improve customer experiences
+                    </p>
+
+                    <button class="expand-btn" onclick="openExpand(1)">
+                        Expand <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="card" id="service-card-2" data-testid="service-card-2">
+                <div class="card-content">
+                    <h3>Technology Transformation</h3>
+                    <p class="default-text">
+                        Give wings to your
+                        business with
+                        connected systems
+                        that power steady
+                        growth </p>
+
+                    <div class="card-image">
+                        <img src="Images/002-What we do/Technology Transformation.jpeg" alt="Technology Transformation">
+                    </div>
+                </div>
+
+                <div class="hover-overlay">
+                    <h3>Technology Transformation</h3>
+                    <p class="default-text">
+                        Give wings to your
+                        business with
+                        connected systems
+                        that power steady
+                        growth </p>
+
+                    <p class="overlay-extra">
+                        AkeeTek helps take your business
+                        global with eCommerce, mobile
+                        applications, and digital
+                        platforms, enabling cloud
+                        adoption, data-driven decisions,
+                        connected devices and AI
+                        automation. </p>
+
+                    <button class="expand-btn" onclick="openExpand(2)">
+                        Expand <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="card" id="service-card-3" data-testid="service-card-3">
+                <div class="card-content">
+                    <h3>Digital &amp; CX Solutions</h3>
+                    <p class="default-text">
+                        Customer experience is
+                        at the center of every
+                        business, personalization
+                        across every touchpoint </p>
+
+                    <div class="card-image">
+                        <img src="Images/002-What we do/Digital & CX.jpeg" alt="Digital CX">
+                    </div>
+                </div>
+
+                <div class="hover-overlay">
+                    <h3>Digital &amp; CX Solutions</h3>
+                    <p class="default-text">
+                        Customer experience is
+                        at the center of every
+                        business, personalization
+                        across every touchpoint </p>
+                    </p>
+
+                    <p class="overlay-extra">
+                        AkeeTek helps organizations
+                        carve digital experience solutions
+                        that enhance engagement,
+                        streamline journeys, and improve
+                        overall business performance,
+                        driving key metrics such as NPS,
+                        CSAT, and LTV. </p>
+
+                    <button class="expand-btn" onclick="openExpand(3)">
+                        Expand <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EXPANDED SECTION -->
+    <!-- EXPANDED SECTION -->
+    <!-- ===== EXPANDED SCREEN ===== -->
+    <section class="expanded" id="expanded">
+
+    <div class="expanded-wrapper">
+
+            <!-- LEFT : SAME SERVICE CARD -->
+            <div class="expand-card"></div>
+
+            <!-- RIGHT : CONTENT PANEL -->
+            <div class="expand-content">
+
+                <h2 id="expandTitle"></h2>
+
+                <ul class="expand-steps">
+                    <li>Discovery Workshops to Assess Current Processes</li>
+                    <li>Identify High-Impact Areas for AI Automation</li>
+                    <li>Define Measurable Outcomes & KPIs</li>
+                    <li>Build an AI Foundation Fabric and Develop Solutions</li>
+                    <li>Implement, Measure, Monitor, and Establish Guardrails</li>
+                    <li>Scale Automation Across Business Functions</li>
+                </ul>
+
+                <div class="expand-quote">
+                    <span></span>
+                    <p id="expandDesc"></p>
+                </div>
+
+                <button class="back" onclick="closeExpand()">‹ Back</button>
+
+            </div>
+
+            
+
+    </div>
+
+    </section>
+
+
+
+
+    <!-- ============ RECOGNITION ============ -->
+    <section class="recognition" data-testid="recognition-section" id="recognition-box">
+
+        <h2 class="section-title">Who we are</h2>
+
+        <div class="recognition-container">
+
+            <div class="recognition-image">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1200&q=80" alt="Recognition">
+                <div class="recognition-image-overlay"></div>
+            </div>
+
+            <div class="recognition-text">
+                <span class="eyebrow">About AkeeTek</span>
+                <h2>Global Recognition &amp; Awards</h2>
+
+                <p>
+                    AkeeTek Tech Solutions delivers innovation-driven IT services trusted by
+                    businesses worldwide. Our commitment to excellence and digital
+                    transformation helps companies scale faster.
+                </p>
+
+                <p>
+                    We combine deep technology expertise with strategic thinking to deliver
+                    measurable business outcomes and long-term value.
+                </p>
+
+                <a href="#" class="outline-btn" data-testid="explore-btn">
+                    Explore More <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ============ SUCCESS STORIES ============ -->
+    <section class="success-stories" data-testid="success-stories">
+
+        <h2 class="section-title">Our Success Stories</h2>
+
+        <div class="stories-wrapper">
+
+            <div class="story active">
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=900&q=80" alt="">
+                </div>
+
+                <div class="story-content">
+                    <span class="eyebrow">Case Study 01</span>
+                    <h3>AI Automation for Customer Experience</h3>
+                    <p>
+                        AkeeTek helped enterprises automate customer support using
+                        AI-driven workflows, reducing operational cost and improving
+                        response time globally.
+                    </p>
+                    <a href="#">Read Case Study <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="story">
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=900&q=80" alt="">
+                </div>
+
+                <div class="story-content">
+                    <span class="eyebrow">Case Study 02</span>
+                    <h3>Cloud Migration Success</h3>
+                    <p>
+                        Migration to cloud infrastructure improved scalability,
+                        reduced downtime and accelerated digital transformation.
+                    </p>
+                    <a href="#">Read Case Study <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="story">
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&q=80" alt="">
+                </div>
+
+                <div class="story-content">
+                    <span class="eyebrow">Case Study 03</span>
+                    <h3>Cyber Security Transformation</h3>
+                    <p>
+                        Advanced cyber defense solutions protected enterprise
+                        systems against modern digital threats.
+                    </p>
+                    <a href="#">Read Case Study <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="story">
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=80" alt="">
+                </div>
+
+                <div class="story-content">
+                    <span class="eyebrow">Case Study 04</span>
+                    <h3>Smart Business Automation</h3>
+                    <p>
+                        Intelligent automation improved productivity and reduced
+                        manual workload across departments.
+                    </p>
+                    <a href="#">Read Case Study <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="story-controls" data-testid="story-controls">
+            <button onclick="prevStory()" aria-label="Previous" data-testid="prev-story">
+                <i class="fa-solid fa-arrow-left"></i>
+            </button>
+
+            <span id="storyCount">1 / 4</span>
+
+            <button onclick="nextStory()" aria-label="Next" data-testid="next-story">
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+
+    </section>
+
+    <!-- ============ OUTCOMES ============ -->
+    <section class="outcomes" data-testid="outcomes-section" id="outcomes-blog">
+
+        <h2 class="section-title">Outcomes</h2>
+
+        <div class="outcomes-container">
+
+            <a href="Blog.html">
+                <div class="outcome-box">
+                    <div class="image-area">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&q=80" alt="">
+                    </div>
+                    <div class="text-area">
+                        <h3 class="highlight-number">51%</h3>
+                        <p>
+                            Businesses achieved measurable growth through AI automation and intelligent workflows.
+                        </p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="Blog.html">
+                <div class="outcome-box">
+                    <div class="image-area">
+                        <img src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?w=600&q=80" alt="">
+                    </div>
+                    <div class="text-area">
+                        <h3 class="highlight-number">$329M</h3>
+                        <p>
+                            Enterprise modernization reduced infrastructure cost while enabling scalable transformation.
+                        </p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="Blog.html">
+                <div class="outcome-box">
+                    <div class="image-area">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80" alt="">
+                    </div>
+                    <div class="text-area">
+                        <h3 class="highlight-number">32%</h3>
+                        <p>
+                            Automation accelerated productivity and minimized repetitive tasks across the workforce.
+                        </p>
+                    </div>
+                </div>
+            </a>
+
+            <a href="Blog.html">
+                <div class="outcome-box">
+                    <div class="image-area">
+                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80" alt="">
+                    </div>
+                    <div class="text-area">
+                        <h3 class="highlight-number">$805B</h3>
+                        <p>
+                            Global investments in cloud & AI technologies continue to drive competitive growth.
+                        </p>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ============ APPROACH ============ -->
+    <section class="approach-section section" data-testid="approach-section">
+
+        <h2 class="section-title">Our Approach</h2>
+
+        <div class="approach-grid">
+
+            <div class="approach-item">
+                <div class="approach-icon-box">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </div>
+                <h3>Ideate</h3>
+                <p>
+                    Deliver higher value while optimizing cloud consumption, cost performance
+                    and reducing technical debt.
+                </p>
+            </div>
+
+            <div class="approach-item">
+                <div class="approach-icon-box">
+                    <i class="fa-solid fa-pen-ruler"></i>
+                </div>
+                <h3>Design</h3>
+                <p>
+                    Personalize experiences across digital platforms and improve engagement
+                    through smart technologies.
+                </p>
+            </div>
+
+            <div class="approach-item">
+                <div class="approach-icon-box">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3>Develop</h3>
+                <p>
+                    Build innovation using automation, AI insights and scalable digital platforms.
+                </p>
+            </div>
+
+            <div class="approach-item">
+                <div class="approach-icon-box">
+                    <i class="fa-solid fa-gears"></i>
+                </div>
+                <h3>Maintain</h3>
+                <p>
+                    Create resilient operations powered by cloud and intelligent workflows.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer" data-testid="footer" id="footer-box">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <span class="logo-mark">
+                        <img src="Images/AkeeTek-Logo.png" alt="AkeeTek-Logo">
+                        <!-- <i class="fa-solid fa-cube"></i> -->
+                    </span>
+                    <h2>AkeeTek</h2>
+                </div>
+
+                <p>
+                    AkeeTek is where the best minds deliver mission-critical software
+                    solutions for global enterprises and SMEs.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#services">AI Automation &amp; Consulting</a></li>
+                    <li><a href="#services">ERP &amp; CRM Solutions</a></li>
+                    <li><a href="#services">Technology Transformation</a></li>
+                    <li><a href="#services">Digital &amp; CX Solutions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#services">What we do</a></li>
+                    <li><a href="#recognition-box">Who we are</a></li>
+                    <li><a href="#footer-box">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Contact</h3>
+                <ul>
+                    <li><i class="fa-solid fa-envelope"></i> info@akeetek.com</li>
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Auckland, 1010, New Zealand
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 <span>AkeeTek</span>. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- React mounts here (rendered empty) -->
+    <div id="root" style="display:none"></div>
+
+    <script src="Javascript/script.js"></script>
+</body>
+
+</html>
